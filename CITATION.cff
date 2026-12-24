@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "SciPlot-Free: Publication-Grade Scientific Plotter & Statistics Studio"
+message: "If you use this open-source scientific tool in teaching, theses, or research, please cite it as below."
+type: software
+authors:
+  - family-names: "Kepir"
+    given-names: "Yusuf"
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
